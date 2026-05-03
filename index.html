@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAPPYBIRTHDAY SAYANG!</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+</head>
+
+<body 
+    style="background-image: url(https://i.pinimg.com/736x/b9/52/e4/b952e45fef04f5a6c68e49daffc9f702.jpg);
+    "class="flex justify-center h-screen items-center"
+>
+    <div 
+    class="bg-white border px-10 py-3 border-4 border-black-300 shadow-lg shadow-white-300 rounded-xl text-center animate__animated animate__backInDown m-8 w-800" id="kartu"
+    >
+        <h1 class="text-4xl font-bold">HAPPY BIRTHDAY!</h1>
+        <h1 class="text-3xl text-orange-500 font-bold 
+        animate__animated
+       animate__pulse
+       animate__infinite">
+        My fineshyt :p</h1>
+        <button class="p-2 bg-black text-white rounded-xl px-2 py-3 border-3 border-gray-300 mt-5 hover:bg-blue-900 transition ease-in animate__animated animate__delay-1s animate__tada" onclick="ubahkartu()"
+        >
+        Click Here
+        </button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tsparticles/confetti@3.0.3/tsparticles.confetti.bundle.min.js"></script>
+    <script>
+    confetti({
+  particleCount: 100,
+  spread: 70,
+  origin: { y: 0.6 },
+});
+let kartu = document.getElementById('kartu')
+function ubahkartu() {
+ kartu.innerHTML = `
+ <h1 class="font-semibold text-wrap animate__animated animate__zoomIn">
+ Hallo sayang, hari ini kamu pecah telur ya? Happy level
+ up sayang yang ke-23 tahun! Doa template pada umumnya
+ wkwkwk. Panjang umur, sehat selalu, last but not 
+ least semoga tahun ini tahunnya kamu. Dan yang pastinya
+ apapun yang terjadi di tahun ini kamu harus kuat menghadapi 
+ cobaan dan tantangan ke depannya. Ingat ya, di setiap proses 
+ kamu ada aku yang selalu setia untuk terus support kamu. 
+ No matter what happens, I'll be here for you.
+ And wish you all the best sayang! Oh iya, btw ini pertama
+ kalinya aku bikin codingan spesial buat kamu. Maaf ya
+ kalau kurang bagus, but I'm trying so hard for this hehe.
+ Semoga kamu suka ya!
+ </h1>
+
+ <h2 class="mt-3 animate__animated animate__fadeIn">
+ - From : Keci -
+ </h2>
+ `;
+}
+    </script>
+</body>
+</html>
